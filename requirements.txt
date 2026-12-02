@@ -1,0 +1,6 @@
+El nombre de instalación es scikit-learn, aunque en el código se importe como sklearn. Incluye también Jupyter para ejecutar el notebook:
+
+pandas
+numpy
+scikit-learn
+jupyter
